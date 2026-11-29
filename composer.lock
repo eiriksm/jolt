@@ -93,12 +93,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/eiriksm/lux-rx.git",
-                "reference": "ccb80b469e18087f5b12da371bfb3dd15067d107"
+                "reference": "68c65eb8bba2b2bf11ff084aa495eded6544e90c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/eiriksm/lux-rx/zipball/ccb80b469e18087f5b12da371bfb3dd15067d107",
-                "reference": "ccb80b469e18087f5b12da371bfb3dd15067d107",
+                "url": "https://api.github.com/repos/eiriksm/lux-rx/zipball/68c65eb8bba2b2bf11ff084aa495eded6544e90c",
+                "reference": "68c65eb8bba2b2bf11ff084aa495eded6544e90c",
                 "shasum": ""
             },
             "default-branch": true,
@@ -111,7 +111,7 @@
                 "source": "https://github.com/eiriksm/lux-rx/tree/main",
                 "issues": "https://github.com/eiriksm/lux-rx/issues"
             },
-            "time": "2026-10-10T20:05:15+00:00"
+            "time": "2026-11-08T11:04:16+00:00"
         },
         {
             "name": "eiriksm/unit-counter-face",
@@ -157,5 +157,5 @@
     "prefer-lowest": false,
     "platform": {},
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
